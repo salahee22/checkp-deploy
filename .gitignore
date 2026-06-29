@@ -1,0 +1,24 @@
+# Dépendances
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Variables d'environnement
+.env
+server/.env
+
+# Build de production
+client/dist/
+server/public/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
